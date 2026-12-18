@@ -1,0 +1,47 @@
+[
+  {
+    "id": "6f1c2a9e-7b4d-4c1e-9a2f-5d8e6b7c0a01",
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 15.99,
+    "inStock": true,
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "6f1c2a9e-7b4d-4c1e-9a2f-5d8e6b7c0a02",
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 59.9,
+    "inStock": true,
+    "createdAt": "2026-12-01T09:05:00.000Z",
+    "updatedAt": "2026-12-01T09:05:00.000Z"
+  },
+  {
+    "id": "6f1c2a9e-7b4d-4c1e-9a2f-5d8e6b7c0a03",
+    "name": "Notebook A5",
+    "category": "Stationery",
+    "price": 2.5,
+    "inStock": true,
+    "createdAt": "2026-12-01T09:10:00.000Z",
+    "updatedAt": "2026-12-01T09:10:00.000Z"
+  },
+  {
+    "id": "6f1c2a9e-7b4d-4c1e-9a2f-5d8e6b7c0a04",
+    "name": "Gel Pen Set",
+    "category": "Stationery",
+    "price": 4,
+    "inStock": false,
+    "createdAt": "2026-12-01T09:15:00.000Z",
+    "updatedAt": "2026-12-01T09:15:00.000Z"
+  },
+  {
+    "id": "6f1c2a9e-7b4d-4c1e-9a2f-5d8e6b7c0a05",
+    "name": "Running Shoes",
+    "category": "Sports",
+    "price": 79,
+    "inStock": true,
+    "createdAt": "2026-12-01T09:20:00.000Z",
+    "updatedAt": "2026-12-01T09:20:00.000Z"
+  }
+]
